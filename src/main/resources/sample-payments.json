@@ -1,0 +1,47 @@
+[
+  {
+    "paymentId": "11111111-1111-1111-1111-111111111111",
+    "debitAccountId": "20-15-88/43917265",
+    "creditAccountId": "20-15-88/98765432",
+    "amount": 100.50,
+    "currency": "GBP",
+    "reference": "Payment 1",
+    "timestamp": "2026-04-18T10:00:00Z"
+  },
+  {
+    "paymentId": "22222222-2222-2222-2222-222222222222",
+    "debitAccountId": "20-15-88/43917265",
+    "creditAccountId": "30-22-11/55556666",
+    "amount": 300000.00,
+    "currency": "GBP",
+    "reference": "High Value Payment",
+    "timestamp": "2026-04-18T10:05:00Z"
+  },
+  {
+    "paymentId": "33333333-3333-3333-3333-333333333333",
+    "debitAccountId": "20-15-88/12345678",
+    "creditAccountId": "20-15-88/98765432",
+    "amount": 50.00,
+    "currency": "GBP",
+    "reference": "Suspended Account Test",
+    "timestamp": "2026-04-18T10:10:00Z"
+  },
+  {
+    "paymentId": "44444444-4444-4444-4444-444444444444",
+    "debitAccountId": "20-15-88/00000000",
+    "creditAccountId": "20-15-88/98765432",
+    "amount": 75.00,
+    "currency": "GBP",
+    "reference": "Invalid Account Test",
+    "timestamp": "2026-04-18T10:15:00Z"
+  },
+  {
+    "paymentId": "55555555-5555-5555-5555-555555555555",
+    "debitAccountId": "INVALID-ACCOUNT",
+    "creditAccountId": "UNKNOWN-ACCOUNT",
+    "amount": 120.00,
+    "currency": "GBP",
+    "reference": "Invalid accounts",
+    "timestamp": "2026-04-18T10:20:00Z"
+  }
+]
